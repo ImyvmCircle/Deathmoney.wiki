@@ -10,7 +10,7 @@
 * /imyvmcommand [name] ex/execute [player/TRUE]
 
 ## Special Usage for Dev Branch
-### Create A Teleport Command (Location Format: worldname:x:y:z)
+### Create A Teleport Command (Location Format: worldname:X:Y:Z)
 * /imyvmcommand [name] create
 * /imyvmcommand [name] add [location]
 * /imyvmcommand [name] tp
